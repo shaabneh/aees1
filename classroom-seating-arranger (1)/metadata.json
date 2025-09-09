@@ -1,0 +1,5 @@
+{
+  "name": "Classroom Seating Arranger",
+  "description": "An interactive application to arrange student seating in a classroom. Supports individual and bulk name entry, alphabetical and random sorting, and drag-and-drop seat swapping. The interface is in Arabic.",
+  "requestFramePermissions": []
+}
